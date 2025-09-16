@@ -76,7 +76,7 @@ Performed in **Google Sheets** using the following steps:
 ### 📬 Contact
 
 - 📧 Email: [rajnikanthkumar18@gmail.com](mailto:rajnikanthkumar18@gmail.com)  
-- 🔗 LinkedIn: [linkedin.com/in/shubham35](https://www.linkedin.com/in/shubham35/)
+- 🔗 LinkedIn: [www.linkedin.com/in/rajnikant-kumar-679624285](www.linkedin.com/in/rajnikant-kumar-679624285)
 
 ---
 
