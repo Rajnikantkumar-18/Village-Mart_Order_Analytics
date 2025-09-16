@@ -75,7 +75,7 @@ Performed in **Google Sheets** using the following steps:
 
 ### 📬 Contact
 
-- 📧 Email: [shubhamkr3524@gmail.com](mailto:shubhamkr3524@gmail.com)  
+- 📧 Email: [rajnikanthkumar18@gmail.com](mailto:rajnikanthkumar18@gmail.com)  
 - 🔗 LinkedIn: [linkedin.com/in/shubham35](https://www.linkedin.com/in/shubham35/)
 
 ---
